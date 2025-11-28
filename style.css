@@ -1,0 +1,80 @@
+/* ===== BODY & GRADIENT ===== */
+body {
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ===== WEATHER CARD ===== */
+.weather-card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(8px);
+  border-radius: 20px;
+  color: #fff;
+  width: 350px;
+  transition: 0.3s ease-in-out;
+}
+
+.weather-card:hover {
+  transform: translateY(-5px);
+}
+
+/* ===== WEATHER ICON FLOAT ANIMATION ===== */
+#weather-icon {
+  animation: float 2s infinite ease-in-out;
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+/* ===== HOURLY FORECAST SECTION ===== */
+#hourly-forecast {
+  display: flex;
+  overflow-x: auto;
+  gap: 10px;
+  margin-top: 10px;
+  padding-bottom: 10px;
+}
+
+/* Scrollbar Styling (Optional) */
+#hourly-forecast::-webkit-scrollbar {
+  height: 6px;
+}
+
+#hourly-forecast::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.4);
+  border-radius: 3px;
+}
+
+/* Individual Forecast Cards */
+.forecast-card {
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(5px);
+  padding: 10px;
+  border-radius: 15px;
+  min-width: 100px;
+  color: #fff;
+  text-align: center;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+.forecast-card i {
+  font-size: 24px;
+  margin: 5px 0;
+}
+
+.forecast-card h6 {
+  margin: 5px 0;
+}
+
+/* Fade-in animation for cards */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
